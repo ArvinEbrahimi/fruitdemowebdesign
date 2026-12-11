@@ -1,0 +1,39 @@
+/* Apply smoothie-theme and data-flavor to the same section. */
+.smoothie-theme {
+  color: var(--smoothie-ink);
+  background:
+    radial-gradient(ellipse at 48% 58%, var(--smoothie-glow), transparent 60%),
+    linear-gradient(132deg, var(--smoothie-middle), var(--smoothie-dark) 78%);
+}
+
+.smoothie-theme[data-flavor="peach-ginger"] {
+  --smoothie-dark: #371923;
+  --smoothie-middle: #713b39;
+  --smoothie-glow: #a85343;
+  --smoothie-accent: #ffc394;
+  --smoothie-ink: #fff5e9;
+}
+
+.smoothie-theme[data-flavor="strawberry-hibiscus"] {
+  --smoothie-dark: #2f0f26;
+  --smoothie-middle: #701e45;
+  --smoothie-glow: #b9405c;
+  --smoothie-accent: #ff9fa9;
+  --smoothie-ink: #fff1f4;
+}
+
+.smoothie-theme[data-flavor="pineapple-passionfruit"] {
+  --smoothie-dark: #352713;
+  --smoothie-middle: #735118;
+  --smoothie-glow: #95691e;
+  --smoothie-accent: #ffe19a;
+  --smoothie-ink: #fff8e4;
+}
+
+.smoothie-theme[data-flavor="blackberry-vanilla"] {
+  --smoothie-dark: #20162e;
+  --smoothie-middle: #46305d;
+  --smoothie-glow: #755387;
+  --smoothie-accent: #ddbdf4;
+  --smoothie-ink: #fbf1ff;
+}

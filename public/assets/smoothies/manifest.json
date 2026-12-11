@@ -1,0 +1,53 @@
+{
+  "themes": "themes.css",
+  "brand": {
+    "mark": "brand-mark.png",
+    "favicon": "favicon.png"
+  },
+  "flavors": [
+    {
+      "id": "peach-ginger",
+      "name": "Peach & Ginger",
+      "hero": "peach-ginger/hero.png",
+      "thumbnail": "peach-ginger/thumbnail.png",
+      "ingredients": [
+        "peach-ginger/peach-half.png",
+        "peach-ginger/peach-wedge.png",
+        "peach-ginger/ginger.png"
+      ]
+    },
+    {
+      "id": "strawberry-hibiscus",
+      "name": "Strawberry & Hibiscus",
+      "hero": "strawberry-hibiscus/hero.png",
+      "thumbnail": "strawberry-hibiscus/thumbnail.png",
+      "ingredients": [
+        "strawberry-hibiscus/strawberry.png",
+        "strawberry-hibiscus/strawberry-half.png",
+        "strawberry-hibiscus/hibiscus.png"
+      ]
+    },
+    {
+      "id": "pineapple-passionfruit",
+      "name": "Pineapple & Passionfruit",
+      "hero": "pineapple-passionfruit/hero.png",
+      "thumbnail": "pineapple-passionfruit/thumbnail.png",
+      "ingredients": [
+        "pineapple-passionfruit/passionfruit-half.png",
+        "pineapple-passionfruit/pineapple-wedge.png",
+        "pineapple-passionfruit/pineapple-slice.png"
+      ]
+    },
+    {
+      "id": "blackberry-vanilla",
+      "name": "Blackberry & Vanilla",
+      "hero": "blackberry-vanilla/hero.png",
+      "thumbnail": "blackberry-vanilla/thumbnail.png",
+      "ingredients": [
+        "blackberry-vanilla/blackberry.png",
+        "blackberry-vanilla/blackberry-pair.png",
+        "blackberry-vanilla/vanilla-pod.png"
+      ]
+    }
+  ]
+}
